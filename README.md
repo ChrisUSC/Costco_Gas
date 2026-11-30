@@ -51,7 +51,7 @@ public/ (HTML, JS, CSS, us_stores.json) ──► Cloudflare Pages static hostin
 - **Prices** never touch git. They live in R2 and are streamed to the site by the Pages middleware.
 - **Store list** (`public/us_stores.json`) is in git. A weekly workflow discovers new warehouses and opens a pull request for review.
 - **Schedule:** prices update hourly. A scheduled job on Cloudflare starts `fetch_prices.yml` through GitHub's `workflow_dispatch` API once an hour; the workflow has no schedule of its own. Overlapping runs queue instead of racing. Discovery runs Mondays at 08:00 UTC. Any workflow can also be started by hand from the Actions tab.
-- **Cloudflare scraper (alternative):** `scraper/` is a Worker that does the same hourly scrape on Cloudflare's free plan, with no GitHub Actions involved. It starts in shadow mode, writing its own copies under `worker-test/`, so it can run next to the GitHub workflow until it's trusted. See [Cloudflare scraper](#cloudflare-scraper).
+- **Cloudflare scraper (alternative):** `scraper/` is a Worker that does the same hourly scrape on Cloudflare's free plan, with no GitHub Actions involved. It now writes the live `us_latest.json` and `us_history.json`; it can be put back in shadow mode (its own copies under `worker-test/`) to run next to the GitHub workflow. See [Cloudflare scraper](#cloudflare-scraper).
 
 ## Project structure
 
@@ -247,7 +247,7 @@ npx wrangler deploy -c scraper/wrangler.jsonc
 
 Then open `https://costco-gas-scrape.<your-subdomain>.workers.dev/probe`. It fetches six stores and reports whether Costco answers requests from Cloudflare. If it says they're blocked, stop here: this approach won't work, and the GitHub workflow carries on as before.
 
-**Shadow mode:** with `WRITE_PREFIX` set to `worker-test/` (the default), the Worker copies the live files once, then keeps its own `worker-test/us_latest.json` and `worker-test/us_history.json`, and never writes the live ones. Compare them with the live files over a few days. The site serves them at `/worker-test/us_latest.json`. Each run logs a summary (stores fetched, HTTP statuses, confirmed changes, rejections) under the Worker's **Logs** in the Cloudflare dashboard. `/status` shows the mode and any run in progress.
+**Shadow mode:** with `WRITE_PREFIX` set to `worker-test/`, the Worker copies the live files once, then keeps its own `worker-test/us_latest.json` and `worker-test/us_history.json`, and never writes the live ones. Compare them with the live files over a few days. The site serves them at `/worker-test/us_latest.json`. Each run logs a summary (stores fetched, HTTP statuses, confirmed changes, rejections) under the Worker's **Logs** in the Cloudflare dashboard. `/status` shows the mode and any run in progress.
 
 **Switching over:**
 

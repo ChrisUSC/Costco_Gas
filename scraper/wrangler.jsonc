@@ -37,9 +37,9 @@
     ]
   },
   "vars": {
-    // "worker-test/" = shadow mode, writing its own copies next to the live files.
-    // Set to "" to take over us_latest.json / us_history.json.
-    "WRITE_PREFIX": "worker-test/",
-    "ENABLE_PROBE": "1"
+    // "" = live: this Worker writes us_latest.json / us_history.json at the top of the bucket.
+    // Set to "worker-test/" for shadow mode, writing its own copies next to the live files.
+    "WRITE_PREFIX": "",
+    "ENABLE_PROBE": "0"
   }
 }
