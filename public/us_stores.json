@@ -9815,6 +9815,45 @@
             },
             "tz": "America/Chicago"
         },
+        "Lincoln Park": {
+            "url": "https://www.costco.com/w/-/il/chicago/380",
+            "warehouse_id": "380",
+            "lat": 41.92973732,
+            "lng": -87.67697403,
+            "address": "2746 N CLYBOURN AVE, CHICAGO, IL 60614-1006",
+            "phone": "(773) 360-2053",
+            "gas_hours": {
+                "mon": [
+                    "06:00",
+                    "22:00"
+                ],
+                "tue": [
+                    "06:00",
+                    "22:00"
+                ],
+                "wed": [
+                    "06:00",
+                    "22:00"
+                ],
+                "thu": [
+                    "06:00",
+                    "22:00"
+                ],
+                "fri": [
+                    "06:00",
+                    "22:00"
+                ],
+                "sat": [
+                    "06:00",
+                    "20:30"
+                ],
+                "sun": [
+                    "06:00",
+                    "19:30"
+                ]
+            },
+            "tz": "America/Chicago"
+        },
         "Loves Park": {
             "url": "https://www.costco.com/w/-/il/loves-park/1353",
             "warehouse_id": "1353",
@@ -15710,6 +15749,45 @@
             "lng": -77.6133106,
             "address": "335 WESTFALL ROAD, ROCHESTER, NY 14620-4603",
             "phone": "(585) 471-6906",
+            "gas_hours": {
+                "mon": [
+                    "06:00",
+                    "22:00"
+                ],
+                "tue": [
+                    "06:00",
+                    "22:00"
+                ],
+                "wed": [
+                    "06:00",
+                    "22:00"
+                ],
+                "thu": [
+                    "06:00",
+                    "22:00"
+                ],
+                "fri": [
+                    "06:00",
+                    "22:00"
+                ],
+                "sat": [
+                    "06:00",
+                    "20:30"
+                ],
+                "sun": [
+                    "06:00",
+                    "19:30"
+                ]
+            },
+            "tz": "America/New_York"
+        },
+        "Staten Island": {
+            "url": "https://www.costco.com/w/-/ny/staten-island/316",
+            "warehouse_id": "316",
+            "lat": 40.57280632,
+            "lng": -74.16903638,
+            "address": "2975 RICHMOND AVE, STATEN ISLAND, NY 10314-5851",
+            "phone": "(718) 982-9525",
             "gas_hours": {
                 "mon": [
                     "06:00",
@@ -22405,6 +22483,45 @@
             "lng": -91.4513,
             "address": "1420 BLACK AVENUE, EAU CLAIRE, WI 54703-1354",
             "phone": "(715) 598-6755",
+            "gas_hours": {
+                "mon": [
+                    "06:00",
+                    "22:00"
+                ],
+                "tue": [
+                    "06:00",
+                    "22:00"
+                ],
+                "wed": [
+                    "06:00",
+                    "22:00"
+                ],
+                "thu": [
+                    "06:00",
+                    "22:00"
+                ],
+                "fri": [
+                    "06:00",
+                    "22:00"
+                ],
+                "sat": [
+                    "06:00",
+                    "20:30"
+                ],
+                "sun": [
+                    "06:00",
+                    "19:30"
+                ]
+            },
+            "tz": "America/Chicago"
+        },
+        "Franklin": {
+            "url": "https://www.costco.com/w/-/wi/franklin/1808",
+            "warehouse_id": "1808",
+            "lat": 42.904198,
+            "lng": -87.952885,
+            "address": "7829 S 27TH ST, FRANKLIN, WI 53132-9497",
+            "phone": "(414) 892-5000",
             "gas_hours": {
                 "mon": [
                     "06:00",
