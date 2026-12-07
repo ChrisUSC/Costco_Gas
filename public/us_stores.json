@@ -19112,6 +19112,45 @@
             },
             "tz": "America/Chicago"
         },
+        "N Katy": {
+            "url": "https://www.costco.com/w/-/tx/cypress/1807",
+            "warehouse_id": "1807",
+            "lat": 29.900925,
+            "lng": -95.753275,
+            "address": "8302 W GRAND PARKWAY N, CYPRESS, TX 77433-5229",
+            "phone": "(281) 712-8422",
+            "gas_hours": {
+                "mon": [
+                    "06:00",
+                    "22:00"
+                ],
+                "tue": [
+                    "06:00",
+                    "22:00"
+                ],
+                "wed": [
+                    "06:00",
+                    "22:00"
+                ],
+                "thu": [
+                    "06:00",
+                    "22:00"
+                ],
+                "fri": [
+                    "06:00",
+                    "22:00"
+                ],
+                "sat": [
+                    "06:00",
+                    "20:30"
+                ],
+                "sun": [
+                    "06:00",
+                    "19:30"
+                ]
+            },
+            "tz": "America/Chicago"
+        },
         "NW San Antonio": {
             "url": "https://www.costco.com/w/-/tx/san-antonio/689",
             "warehouse_id": "689",
